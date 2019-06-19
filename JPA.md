@@ -18,3 +18,6 @@
 ### [JPA fetchType 종류](https://yellowh.tistory.com/126)
 - FetchType.EAGER
 - FetchType.LAZY
+
+
+### [JPA QueryDSL](https://jojoldu.tistory.com/394)
