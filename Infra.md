@@ -16,6 +16,19 @@ Host snack-news
 ```
 
 - `ssh snack-news` -> OK🙋‍♂️
+### OS
+- OS 확인
+	- `cat /etc/*-release`
+- 타임존 확인
+	- `date`
+- 타임존 변경
+	- [Amazon EC2](https://docs.aws.amazon.com/ko_kr/AWSEC2/latest/UserGuide/set-time.html)
+- SeLinux 확인
+	- `sestatus`
+- SeLinux 변경
+	- `vim /etc/selinux/config`
+	- `disabled`
+	- `sudo reboot`
 
 ### Java
 - Java 1.8 설치
