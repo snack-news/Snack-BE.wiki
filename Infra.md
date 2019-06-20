@@ -16,6 +16,8 @@ Host snack-news
 ```
 
 - `ssh snack-news` -> OK🙋‍♂️
+
+
 ### OS
 - OS 확인
 	- `cat /etc/*-release`
@@ -29,6 +31,11 @@ Host snack-news
 	- `vim /etc/selinux/config`
 	- `disabled`
 	- `sudo reboot`
+- hostName 확인
+	- `hostname`
+- hostName 변경
+	- `hostname 이름`
+
 
 ### Java
 - Java 1.8 설치
