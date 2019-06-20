@@ -18,4 +18,19 @@ Host snack-news
 - `ssh snack-news` -> OK🙋‍♂️
 
 ### Java
-`sudo yum install -y java-1.8.0-openjdk-devel.x86_64`
+- Java 1.8 설치
+	- `sudo yum install -y java-1.8.0-openjdk-devel.x86_64`
+- Java 1.7 -> 1.8로 변경
+	- `sudo /usr/sbin/alternatives --config java`
+- Java version 확인
+	- `java -version`
+
+
+### Git
+- Git 설치
+	- `sudo yum install git`
+- Git version 확인
+	- `git --version`
+- Backend API
+	- `git clone https://github.com/snack-news/Snack-BE.git`
+	- `./gradlew test`
