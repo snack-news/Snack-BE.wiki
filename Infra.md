@@ -34,7 +34,7 @@ Host snack-news
 - hostName 확인
 	- `hostname`
 - hostName 변경
-	- `hostname 이름`
+	- `vi /etc/sysconfig/network`
 
 
 ### Java
