@@ -39,6 +39,7 @@ Host snack-news
 	- `ulimit -aS`
 - ulimit 변경
 	- `vim /etc/security/limits.conf`
+	- open file : 8192
 
 
 ### Java
