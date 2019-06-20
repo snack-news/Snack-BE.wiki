@@ -35,6 +35,10 @@ Host snack-news
 	- `hostname`
 - hostName 변경
 	- `vi /etc/sysconfig/network`
+- ulimit 확인
+	- `ulimit -aS`
+- ulimit 변경
+	- `vim /etc/security/limits.conf`
 
 
 ### Java
