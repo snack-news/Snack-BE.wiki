@@ -59,3 +59,18 @@ Host snack-news
 - Backend API
 	- `git clone https://github.com/snack-news/Snack-BE.git`
 	- `./gradlew test`
+
+
+
+
+## AWS
+### Code Deploy
+```
+sudo yum -y update
+sudo yum install -y aws-cli
+# aws configure
+cd /home/ec2-user/
+sudo aws configure
+```
+
+
