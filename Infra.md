@@ -63,14 +63,6 @@ Host snack-news
 
 
 
-## AWS
-### Code Deploy
-```
-sudo yum -y update
-sudo yum install -y aws-cli
-# aws configure
-cd /home/ec2-user/
-sudo aws configure
-```
-
-
+## Reference
+- <https://jojoldu.tistory.com/265>
+- <https://lenditkr.github.io/infrastructure/deploy-1/>
