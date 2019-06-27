@@ -22,3 +22,8 @@
 
 ### [JPA QueryDSL](https://jojoldu.tistory.com/394)
 - <http://www.querydsl.com/static/querydsl/3.4.3/reference/ko-KR/html_single/>
+
+### CriteriaBuilder
+- 객체지향 쿼리를 작성하려면 JPQL을 이용해야한다.
+- Critera쿼리는 JPQL을 편하게 작성하도록 도와주는 API. 빌더클래스 모음
+- 그 쿼리를 생성하는 실질적인 클래스가 CriteriaBuilder입니다.
