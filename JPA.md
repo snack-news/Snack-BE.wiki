@@ -21,3 +21,4 @@
 
 
 ### [JPA QueryDSL](https://jojoldu.tistory.com/394)
+- <http://www.querydsl.com/static/querydsl/3.4.3/reference/ko-KR/html_single/>
