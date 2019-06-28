@@ -1,4 +1,3 @@
-## Install Guide
 ### [SSH 접근 방법](https://jojoldu.tistory.com/259)
 - `snack-news.pem`을 받는다.
 - `cp snack-news.pem ~/.ssh`
@@ -60,6 +59,7 @@ Host snack-news
 	- `git clone https://github.com/snack-news/Snack-BE.git`
 	- `./gradlew test`
 
-
+### Nginx
+- <https://ohgyun.com/477>
 
 
