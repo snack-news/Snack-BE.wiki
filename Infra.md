@@ -60,6 +60,7 @@ Host snack-news
 	- `./gradlew test`
 
 ### Nginx
-- <https://ohgyun.com/477>
+- [Reverse Proxy 개념](https://www.joinc.co.kr/w/man/12/proxy)
+- [Nginx HTTP Server - 1. 작업환경 준비하기](https://ohgyun.com/477)
 
 
