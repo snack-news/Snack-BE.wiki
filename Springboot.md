@@ -1,1 +1,5 @@
 ## Springboot
+
+### Spring Actuator
+- 각종 서버 관련 Metric 제공
+- <https://supawer0728.github.io/2018/05/12/spring-actuator/>
