@@ -64,3 +64,5 @@ Host snack-news
 - [Nginx HTTP Server - 1. 작업환경 준비하기](https://ohgyun.com/477)
 
 
+### NPM
+- <https://docs.aws.amazon.com/ko_kr/sdk-for-javascript/v2/developer-guide/setting-up-node-on-ec2-instance.html>
