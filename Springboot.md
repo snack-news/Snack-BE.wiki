@@ -31,3 +31,6 @@
 - https://medium.com/@jovannypcg/understanding-springs-controlleradvice-cd96a364033f
 - https://www.slideshare.net/topcredu/exceptionhandler-controlleradvice
 - https://singun.github.io/2019/06/09/spring-controlleradvice-exceptionhandler/#Advising-controllers-with-ControllerAdvice-and-RestControllerAdvice
+
+### Spring Guide - Exception 전략
+- https://cheese10yun.github.io/spring-guide-exception/
