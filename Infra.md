@@ -66,3 +66,9 @@ Host snack-news
 
 ### NPM
 - <https://docs.aws.amazon.com/ko_kr/sdk-for-javascript/v2/developer-guide/setting-up-node-on-ec2-instance.html>
+
+### PM2
+- node deploy
+
+### htop
+- top GUI 버젼

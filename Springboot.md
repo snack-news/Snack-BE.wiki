@@ -15,7 +15,7 @@
 
 ### `@ControllerAdvice`를 이용한 예외처리
 #### `@ExceptionHandler`
-- https://singun.github.io/2019/06/09/spring-controlleradvice-exceptionhandler/
+- https://docs.spring.io/spring/docs/4.3.12.RELEASE/spring-framework-reference/htmlsingle/#mvc-ann-exceptionhandler
 - 컨트롤러 내 메서드에 선언하여 사용하며, 감지할 예외를 명시해야한다.
 - 명시된 예외가 발생 시, 정의한 메서드가 실행되어 예외 상황에 대한 적절한 응답을 보낼 수 있다.
 - 예외 처리 로직을 분리할 수 있고, 좀 더 깔끔하게 세분화 가능
