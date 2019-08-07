@@ -9,3 +9,6 @@
 
 #### Pull Panda - Auto Code Review
 - <https://pullreminders.com>
+
+#### Github Template
+- <https://help.github.com/en/articles/creating-a-pull-request-template-for-your-repository#adding-a-pull-request-template>
