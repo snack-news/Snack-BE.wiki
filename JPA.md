@@ -27,3 +27,11 @@
 - 객체지향 쿼리를 작성하려면 JPQL을 이용해야한다.
 - Critera쿼리는 JPQL을 편하게 작성하도록 도와주는 API. 빌더클래스 모음
 - 그 쿼리를 생성하는 실질적인 클래스가 CriteriaBuilder입니다.
+
+### paging
+- https://www.popit.kr/spring-boot-jpa-페이징-api-만들기/
+- https://gyumin-kim.github.io/optional-pathvariable/
+- Optional과 선택적 매개변수
+   - Optional을 메서드의 매개변수로 사용했을 시, InterlliJ에서 경고 발생
+   - https://www.wangler.io/blog/2017/java8-optionals.html
+   - http://dolszewski.com/java/java-optional-parameters/
