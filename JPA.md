@@ -2,7 +2,7 @@
 
 
 ### [JPA CascadeType 종류](http://chomman.github.io/blog/java/jpa/programming/jpa-cascadetype-%EC%A2%85%EB%A5%98/)
-- CascadeType.RESIST
+- CascadeType.PERSIST
 	- 엔티티를 생성하고, 연관 엔티티를 추가하였을 때 persist() 를 수행하면 연관 엔티티도 함께 persist()가 수행된다.
 	- 만약 연관 엔티티가 DB에 등록된 키값을 가지고 있다면 detached entity passed to persist Exception이 발생한다.
 - CascadeType.MERGE
